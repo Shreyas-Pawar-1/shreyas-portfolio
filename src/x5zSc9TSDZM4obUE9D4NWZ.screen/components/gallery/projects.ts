@@ -1,3 +1,4 @@
+import { industries } from '../industries'
 import { deepSea, fnLeisure, valet, type World } from '../worlds/data'
 import type { CoverName } from './Cover'
 import { curtisShot, enterpryzeShot, momrizeShot, workbookCover, workbookPages } from './shots'
@@ -67,6 +68,7 @@ export const projects: Project[] = [
     name: 'Curtis Campers',
     kind: 'Websites',
     type: 'UK campervan rental and booking website',
+    tags: industries.curtisCampers.tags,
     role: 'Website Design & Development',
     context: 'UK campervan rental and booking website · Built in Wix Studio',
     about:
@@ -91,6 +93,7 @@ export const projects: Project[] = [
     name: 'Momrize',
     kind: 'Websites',
     type: 'Mama wellbeing brand website',
+    tags: industries.momrize.tags,
     role: 'Website Design & Wix Studio Development',
     context: 'Mama wellbeing brand website',
     about: 'A website project for a mama wellbeing brand, developed in Wix Studio.',
@@ -112,6 +115,7 @@ export const projects: Project[] = [
     name: 'Enterpryze',
     kind: 'Websites',
     type: 'Optimisation and responsiveness',
+    tags: industries.enterpryze.tags,
     role: 'Website Optimization & Responsive Design',
     context: 'Website project · 2026',
     about: "I worked on improving the website's responsiveness and overall website experience through optimization.",
@@ -155,12 +159,13 @@ export const projects: Project[] = [
   },
 ]
 
-/** The Multiverse's three share its name, card line, link and screenshot. Their popup copy is the gallery's own. */
+/** The Multiverse's three share its name, card line, industry, link and screenshot. Their popup copy is the gallery's own. */
 function featured(world: World, popup: Pick<Project, 'role' | 'context' | 'about' | 'work' | 'colours'>): Project {
   return {
     name: world.name,
     kind: 'Websites',
     type: world.category,
+    tags: world.industry.tags,
     url: world.url,
     image: world.screenshot,
     ...popup,
@@ -179,6 +184,8 @@ export type Project = {
   kind: Kind
   /** The line under the name on the card. */
   type: string
+  /** The website's industry, on the card. Printed work has none. */
+  tags?: string[]
   /** The popup's own copy, from here to `work`. */
   role: string
   context?: string

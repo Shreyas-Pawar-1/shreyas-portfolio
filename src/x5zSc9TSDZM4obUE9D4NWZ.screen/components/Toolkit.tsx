@@ -11,7 +11,7 @@ export function Toolkit() {
   const clear = () => setActive(null)
 
   return (
-    <section id="toolkit" className="scroll-mt-[72px] px-5 pt-16 pb-14 md:px-10 lg:pt-28 lg:pb-20">
+    <section id="toolkit" aria-label="The Architect's Toolkit" className="scroll-mt-[72px] px-5 pt-16 pb-14 md:px-10 lg:pt-28 lg:pb-20">
       <div className="mx-auto max-w-[1240px]">
         <ChapterHeading name="The Architect's Toolkit">
           What I use, <em>and what for.</em>

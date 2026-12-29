@@ -2,6 +2,7 @@ import deepSeaScene from '../../assets/world-deepsea.jpg'
 import fnLeisureScene from '../../assets/world-fn.jpg'
 import night from '../../assets/night.jpg'
 import valetScene from '../../assets/world-valet.jpg'
+import { industries, type Industry } from '../industries'
 import { deepSeaShot, fnLeisureShot, valetShot } from './shots'
 
 /** The hero's valley at night. The world scenes share its exact composition, so they line up edge to edge. */
@@ -20,6 +21,7 @@ export const deepSea: World = {
     height: 941,
   },
   category: 'Website UI/UX Design & Experience Strategy',
+  industry: industries.deepSea,
   overview:
     'I worked across the website redesign, shaping its information architecture, user flows, navigation, interaction design and responsive experience.',
   chips: ['Information architecture', 'User flows', 'Navigation structure', 'Responsive UI design'],
@@ -63,6 +65,7 @@ export const valet: World = {
     height: 940,
   },
   category: 'Website UI/UX Design & User Journey Optimization',
+  industry: industries.valet,
   overview:
     'I mapped the journeys people take when looking for services and redesigned the service categories to be easier to scan, understand and navigate.',
   chips: ['User journey mapping', 'Service categorisation', 'Service discovery', 'Wix Studio Interactions'],
@@ -106,6 +109,7 @@ export const fnLeisure: World = {
     height: 941,
   },
   category: 'Website UI/UX Design & Digital Experience',
+  industry: industries.fnLeisure,
   overview:
     'I conducted competitor research and restructured website content to make services easier to find and understand.',
   chips: ['Competitor research', 'Content restructuring', 'Information architecture', 'Service discoverability'],
@@ -148,6 +152,7 @@ export type World = {
   name: string
   screenshot: { src: string; srcSet: string; alt: string; width: number; height: number }
   category: string
+  industry: Industry
   overview: string
   chips: string[]
   challenge: string

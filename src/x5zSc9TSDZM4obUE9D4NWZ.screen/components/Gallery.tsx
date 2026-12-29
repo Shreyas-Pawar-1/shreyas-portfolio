@@ -25,6 +25,7 @@ export function Gallery() {
   return (
     <section
       id="gallery"
+      aria-label="The Exploration Gallery"
       className="relative isolate scroll-mt-[72px] overflow-x-clip pt-14 pb-[190px] md:pb-[25vw] lg:pt-20 lg:pb-[22vw]"
     >
       <Dawn />
@@ -66,7 +67,10 @@ export function Gallery() {
             {shown.map((project) => (
               <li
                 key={`${kind}-${project.name}`}
-                className="flex w-[88%] shrink-0 snap-start transition-opacity duration-200 ease-strong md:w-[540px] starting:opacity-0"
+                // On phones, wrapped tags can make the websites' cards taller. A card without tags keeps its own height.
+                className={`flex w-[88%] shrink-0 snap-start transition-opacity duration-200 ease-strong md:w-[540px] starting:opacity-0 ${
+                  project.tags ? '' : 'min-[340px]:max-md:self-start'
+                }`}
               >
                 <ProjectCard project={project} number={projects.indexOf(project) + 1} onOpen={() => setOpen(project)} />
               </li>

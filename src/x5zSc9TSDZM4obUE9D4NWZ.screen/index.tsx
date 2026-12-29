@@ -58,7 +58,7 @@ export const args = {
     "I'm Shreyas, a UI/UX and Website Designer creating thoughtful digital experiences through human-centred thinking, considered design and purposeful use of AI.",
   email: 'mrshreyaspawar@gmail.com',
   resumeUrl:
-    'https://cdn.magicpatterns.com/uploads/7QdALfuDuFfb2vi3NT7yGb/Shreyas_Pawar_-_UI_UX_Designer_Resume.pdf',
+    'https://cdn.magicpatterns.com/uploads/qAca5VjxrGQGMzEUnAvXmZ/Shreyas_Pawar_-_UI_UX_Designer_Resume.pdf',
 }
 
 export const argTypes = {

@@ -1,6 +1,7 @@
 import React, { useEffect, useId, useRef, useState } from 'react'
 import { ArrowUpRight, X } from 'lucide-react'
 
+import { ProjectTags } from '../ProjectTags'
 import type { World } from './data'
 
 /** The longer story. A native modal, so it sits above the moving track, holds focus and closes with Escape. */
@@ -8,7 +9,7 @@ export function ProjectDetails({ world }: { world: World }) {
   const dialog = useRef<HTMLDialogElement>(null)
   const [open, setOpen] = useState(false)
   const title = useId()
-  const { name, category, details, overview, url } = world
+  const { name, category, industry, details, overview, url } = world
 
   // The page holds still behind the panel, without shifting as its scrollbar goes.
   useEffect(() => {
@@ -66,6 +67,12 @@ export function ProjectDetails({ world }: { world: World }) {
             >
               <X aria-hidden className="size-5" />
             </button>
+          </div>
+
+          <div className="mt-5">
+            <h5 className="font-semibold text-(--accent)">Industry</h5>
+            <ProjectTags tags={industry.tags} className="mt-2" />
+            <p className="mt-2 text-[15px] leading-normal text-white/85">{industry.context}</p>
           </div>
 
           <div className="mt-6 grid gap-8 md:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] md:gap-12">

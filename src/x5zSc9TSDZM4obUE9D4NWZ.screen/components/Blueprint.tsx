@@ -8,7 +8,7 @@ import { ResumeLink } from './ResumeLink'
 /** The career so far, as one trail that draws itself down the page. */
 export function Blueprint({ email, resumeUrl }: { email: string; resumeUrl: string }) {
   return (
-    <section id="experience" className="relative scroll-mt-[72px] px-5 pt-14 pb-24 md:px-10 lg:pt-20 lg:pb-40">
+    <section id="experience" aria-label="The Architect's Blueprint" className="relative scroll-mt-[72px] px-5 pt-14 pb-24 md:px-10 lg:pt-20 lg:pb-40">
       {/* Warms the ivory into the first light of the closing sky. */}
       <div
         aria-hidden
@@ -74,6 +74,6 @@ const certifications = [
 
 const languages = [
   { name: 'Marathi', level: 'Fluent' },
-  { name: 'English', level: 'Intermediate' },
-  { name: 'Hindi', level: 'Intermediate' },
+  { name: 'English', level: 'Fluent' },
+  { name: 'Hindi', level: 'Fluent' },
 ]

@@ -35,6 +35,7 @@ export function Worlds() {
       <section
         ref={section}
         id="worlds"
+        aria-label="The Multiverse"
         className="relative isolate scroll-mt-[72px] bg-[#050b17] text-white pinned:h-[calc(470svh-72px)]"
       >
         {landings.map((at, i) => (

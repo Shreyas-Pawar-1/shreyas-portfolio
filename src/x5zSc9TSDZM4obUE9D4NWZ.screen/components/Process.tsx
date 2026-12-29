@@ -7,7 +7,7 @@ import { PageTakingShape } from './PageTakingShape'
 export function Process() {
   const [active, setActive] = useState(0)
   return (
-    <section id="process" className="scroll-mt-[72px] px-5 pt-16 pb-28 md:px-10 lg:pt-28 lg:pb-52" style={{ height: "100%" }}>
+    <section id="process" aria-label="Inside the Architecture" className="scroll-mt-[72px] px-5 pt-16 pb-28 md:px-10 lg:pt-28 lg:pb-52" style={{ height: "100%" }}>
       <div className="mx-auto max-w-[1240px]">
         <ChapterHeading name="Inside the Architecture">
           From a problem <em>to something usable.</em>
